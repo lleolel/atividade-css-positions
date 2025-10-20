@@ -1,0 +1,73 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    font-family: Arial;
+}
+
+body{
+    background-color: rgb(255, 192, 251);
+}
+
+.main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.geladeira{
+    display: flex;
+    gap: 14px;
+    background-color: rgb(114, 53, 255);
+    padding: 40px;
+}
+
+.ignore {
+    margin-top: 400px;
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+.comida img{
+    width: 240px;
+    height: 240px;
+}
+
+/* .vitima img{
+    width: 240px;
+    height: 240px;
+}
+
+.gatocomilao{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+} */
+
+.main h1{
+    margin: 40px;
+
+}
+
+/* POSITION: ABSOLUT; DA ATIVIDADE AQUI !!!! */
+
+.gatosapeca{
+    
+    /* aqui eu defino a posiçao do gatinho escapando da geladeira (div card roxo */
+    position: absolute;
+    top: -80px;
+    left: 300px;
+}
+
+.gatosapeca img{
+
+    /* a qualidade tá muito ruim srry KKKK */
+    width: 400px;
+    height: auto;
+}
+
+.comida{
+
+    /* o gatinho só fugiu da geladeira pq esse position ta aq */
+    position: relative;
+}

@@ -1,0 +1,43 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    font-family: Arial;
+}
+
+body{
+    background-color: rgb(255, 192, 251);
+}
+
+.main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.main h1{
+    margin: 40px;
+}
+
+.geladeira{
+    display: flex;
+    gap: 14px;
+    background-color: rgb(114, 53, 255);
+    padding: 40px;
+}
+
+.ignore {
+  margin-top: 400px;
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+}
+
+/* POSITION: STATIC; DA ATIVIDADE AQUI !!!! */
+
+.comida img{
+    width: 240px;
+    height: 240px;
+
+    /* aqui !!!! ele mantém a formatação original do html (padrão)*/
+    position: static;
+}

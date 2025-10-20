@@ -1,0 +1,43 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    font-family: Arial;
+}
+
+body{
+    background-color: rgb(255, 192, 251);
+}
+
+.main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.ignore{
+    margin-top: 400px;
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+/* POSITION: RELATIVE, ABSOLUTE; DA ATIVIDADE AQUI !!!! */
+
+.geladeira{
+    /* geLadeira */
+    display: flex;
+    gap: 14px;
+    background-color: rgb(114, 53, 255);
+    padding: 40px;
+}
+/* gato na geladera coitado */
+.gatinho-curioso{
+    position: relative;
+    top: 60px;
+    left: -40px;
+}
+
+.gatinho-curioso img{
+    width: 120px;
+    height: auto;
+}

@@ -1,0 +1,65 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    font-family: Arial;
+}
+
+body{
+    background-color: rgb(255, 192, 251);
+}
+
+.main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.main h1{
+    margin: 40px;
+}
+
+.geladeira{
+    display: flex;
+    gap: 14px;
+    background-color: rgb(114, 53, 255);
+    padding: 40px;
+}
+
+.ignore {
+  margin-top: 400px;
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+}
+
+.comida img{
+    width: 240px;
+    height: 240px;
+}
+
+.vitima img{
+    width: 240px;
+    height: 240px;
+}
+
+.gatocomilao img{
+    width: 70px;
+    height: 70px;
+}
+
+/* POSITION: ABSOLUT; DA ATIVIDADE AQUI !!!! */
+
+    /* aqui !!!! vai estar fixado ao pai*/
+.vitima{
+    /* pai */
+    position: relative;
+    width: 240px;
+    height: 240px;
+}
+
+.gatocomilao{
+    /* filhote */
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
